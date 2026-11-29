@@ -8,7 +8,7 @@ Version **v10.9** (29/11/2026).
 
 ## Installation
 
-1. Télécharge `mig31-editor.zip` depuis la page **Releases** et dézippe-le.
+1. Récupère l'archive `mig31-editor.zip` (18 fichiers, 4,86 Mo) et dézippe-la.
 2. Dans l'éditeur GeoFS : **Sélection fichiers** → les **17 `.glb`** → **Upload**.
    Les noms doivent rester ceux fournis (`body.glb`, `gear.glb`, `hook.glb`, `ailL.glb`…).
 3. Ouvre `aircraft.json`, copie tout son contenu, colle-le dans la zone
