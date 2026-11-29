@@ -11,8 +11,8 @@ Version **v10.9** (29/11/2026).
 1. Récupère l'archive `mig31-editor.zip` (18 fichiers, 4,86 Mo) et dézippe-la.
 2. Dans l'éditeur GeoFS : **Sélection fichiers** → les **17 `.glb`** → **Upload**.
    Les noms doivent rester ceux fournis (`body.glb`, `gear.glb`, `hook.glb`, `ailL.glb`…).
-3. Ouvre `aircraft.json`, copie tout son contenu, colle-le dans la zone
-   **aircraft.json (config)** et clique **Save**.
+3. Ouvre [`aircraft.json`](aircraft.json) (dans le dépôt, ou dans l'archive), copie tout
+   son contenu, colle-le dans la zone **aircraft.json (config)** et clique **Save**.
 
 En jeu, si l'avion ne se met pas à jour : **clear cache** puis **reload aircraft** dans le
 panneau de debug.
