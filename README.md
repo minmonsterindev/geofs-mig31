@@ -53,6 +53,11 @@ ailL/R, flapL/R, spoilL/R, stabL/R, rudL/R, revAU/AL/BU/BL   surfaces mobiles
 
 Les versions antérieures et le détail des mesures sont dans l'historique du dépôt.
 
+## Voir aussi
+
+Le mod missiles et bombes pour les avions militaires de GeoFS, d'où vient cet appareil :
+[**minmonsterindev/geofs-missile-mod**](https://github.com/minmonsterindev/geofs-missile-mod).
+
 ## Crédits et licence
 
 - **Modèle en briques et décoration** : minmonsterindev — construit dans Mecabricks,
