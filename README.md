@@ -2,7 +2,7 @@
 
 Un MiG-31 construit en briques LEGO, sous forme de **paquet pour l'éditeur d'avions de GeoFS**
 (`https://www.geo-fs.com/backend/aircraft/`) : 20 fichiers, 6 010 583 o une fois décompressés
-(archive de 2 771 722 o) — sous la limite de 30 fichiers / 10 Mo de l'éditeur.
+(archive de 2 771 722 o).
 
 Cet éditeur est un back-office de GeoFS, pas une page publique : sans compte GeoFS connecté, il
 ne se charge pas (son script revient vide et la liste des avions renvoie le formulaire de
