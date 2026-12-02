@@ -1,15 +1,23 @@
 # MiG-31 Foxhound pour GeoFS
 
-Un MiG-31 construit en briques LEGO, importable dans l'**éditeur d'avions de GeoFS**
-(`https://www.geo-fs.com/backend/aircraft/`). 18 fichiers, 4,86 Mo — sous la limite de
-30 fichiers / 10 Mo de l'éditeur.
+Un MiG-31 construit en briques LEGO, sous forme de **paquet pour l'éditeur d'avions de GeoFS**
+(`https://www.geo-fs.com/backend/aircraft/`) : 20 fichiers, 6 010 583 o une fois décompressés
+(archive de 2 771 722 o) — sous la limite de 30 fichiers / 10 Mo de l'éditeur.
+
+Cet éditeur est un back-office de GeoFS, pas une page publique : sans compte GeoFS connecté, il
+ne se charge pas (son script revient vide et la liste des avions renvoie le formulaire de
+connexion). Ce dépôt ne distribue donc pas un avion « installable en un clic » : il fournit les
+fichiers, et l'installation suppose un accès à cet éditeur. Les modèles restent lisibles et
+réutilisables tels quels (CC BY 4.0).
 
 Version **v10.9** (29/11/2026).
 
 ## Installation
 
-1. Récupère l'archive `mig31-editor.zip` (18 fichiers, 4,86 Mo) et dézippe-la.
-2. Dans l'éditeur GeoFS : **Sélection fichiers** → les **17 `.glb`** → **Upload**.
+1. Récupère l'archive `mig31-editor-v10.9.zip` (20 fichiers, 2 771 722 o) et dézippe-la.
+2. Dans l'éditeur GeoFS, avec un compte connecté : **Sélection fichiers** → les **17 `.glb`**
+   → **Upload**. Les deux fichiers multijoueur (`multiplayer.glb`, `multiplayer-low.glb`) sont
+   des fichiers à part, reconnus à leur nom (doc de l'éditeur, section « Multiplayer models »).
    Les noms doivent rester ceux fournis (`body.glb`, `gear.glb`, `hook.glb`, `ailL.glb`…).
 3. Ouvre [`aircraft.json`](aircraft.json) (dans le dépôt, ou dans l'archive), copie tout
    son contenu, colle-le dans la zone **aircraft.json (config)** et clique **Save**.
@@ -40,6 +48,8 @@ body.glb          fuselage, ailes, dérives, étoiles
 gear.glb          train complet
 hook.glb          crosse
 ailL/R, flapL/R, spoilL/R, stabL/R, rudL/R, revAU/AL/BU/BL   surfaces mobiles
+multiplayer.glb          version multijoueur « proche » (assemblage statique)
+multiplayer-low.glb      version multijoueur « lointaine » (coque voxélisée, 1 m)
 ```
 
 ## Versions
